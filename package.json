@@ -1,0 +1,2 @@
+{"name":"parkitdigital-backend","private":true,"type":"module","scripts":{"start":"node server.js"},"engines":{"node":">=20"},
+"dependencies":{"dotenv":"^16.4.0","express":"^4.21.0","express-rate-limit":"^7.4.0","helmet":"^8.0.0","mongoose":"^8.8.0","nodemailer":"^7.0.0"}}
